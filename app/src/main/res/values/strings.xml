@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Juice Tracker</string>
+    <string name="red">Red</string>
+    <string name="blue">Blue</string>
+    <string name="green">Green</string>
+    <string name="cyan">Cyan</string>
+    <string name="yellow">Yellow</string>
+    <string name="magenta">Magenta</string>
+    <string name="orange">Orange</string>
+    <string name="bottom_sheet_headline">Enter Juice Details</string>
+    <string name="juice_name">Juice Name</string>
+    <string name="juice_description">Description</string>
+    <string name="juice_color">Color</string>
+    <string name="juice_rating">Rating</string>
+    <string name="save">Save</string>
+    <string name="juice_color_description">%s juice color icon</string>
+    <string name="add_juice">Add Juice</string>
+    <string name="delete">Delete</string>
+    <plurals name="number_of_stars">
+        <item quantity="one">%d star</item>
+        <item quantity="other">%d stars</item>
+    </plurals>
+</resources>
